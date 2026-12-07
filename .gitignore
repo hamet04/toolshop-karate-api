@@ -1,0 +1,9 @@
+# Resultados de ejecución (se generan solos)
+target/
+# Secretos: nunca se suben al repositorio
+.env
+*.log
+# Archivos del editor
+.idea/
+*.iml
+.DS_Store

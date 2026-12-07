@@ -1,0 +1,6 @@
+{
+  "id": "#notnull",
+  "name": "#string",
+  "price": "#number",
+  "in_stock": "#boolean"
+}
